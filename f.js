@@ -260,7 +260,7 @@ const rawTransactions = [
     { id: 252, fecha: "26 NOV 26", mes: "NOVIEMBRE", cotizacion: "TICKET DIRECTO", factura: "TC # - 0781", cuenta: "ESCOPICO", monto: 3692.00, montoSinIva: 3182.76, producto: "(PRO 1000)" },
     { id: 252, fecha: "26 NOV 26", mes: "NOVIEMBRE", cotizacion: "TICKET DIRECTO", factura: "TC # - 0785", cuenta: "ING JAIME NIGMO", monto: 34603.99, montoSinIva: 29831.03, producto: "(VINIMEX CLASICA)(SELLADOR CLASICO)" },
     { id: 253, fecha: "27 NOV 26", mes: "NOVIEMBRE", cotizacion: "TICKET DIRECTO", factura: "TC # - 0786", cuenta: "ING JUAN YERVES", monto: 4651.43, montoSinIva: 4009.85, producto: "(VINIMEX 3 EN 1)" },
-    { id: 254, fecha: "27 NOV 26", mes: "NOVIEMBRE", cotizacion: "TICKET DIRECTO", factura: "TC # - 0787", cuenta: "ING JUAN YERVES", monto: 790.00, montoSinIva: 681.03, producto: "(VINIMEX 3 EN 1)" },
+    { id: 254, fecha: "27 NOV 26", mes: "NOVIEMBRE", cotizacion: "TICKET DIRECTO", factura: "TC # - 0787", cuenta: "ING JUAN YERVES", monto: 790.48, montoSinIva: 681.44, producto: "(VINIMEX 3 EN 1)" },
     { id: 255, fecha: "30 NOV 26", mes: "NOVIEMBRE", cotizacion: "220 - 12413", factura: "FICCXX - 6868", cuenta: "FREYCO MEXICO", monto: 8979.56, montoSinIva: 7741.0, producto: "(IMPERCOMEX 5 AÑOS)" },
     { id: 256, fecha: "30 NOV 26", mes: "NOVIEMBRE", cotizacion: "FACTURA DIRECTA", factura: "FICCXX - 6870", cuenta: "ADSA", monto: 1948.80, montoSinIva: 1680.00, producto: "(SOLUTION PRO)" },
 
