@@ -307,7 +307,7 @@ const HIST_2025 = [
 // 2026: [Carlos, Aarón] por mes (Ene, Feb, ...). Agrega una fila cada mes. Javier sale del dataset.
 const OTROS_2026 = [
     [44329.31, 151835.34], [75615.52, 582231.90], [23277.59, 952066.38], [35462.07, 337859.48], [77859.48, 314118.97],
-    [88008.62, 363098.28], [80360.34, 566065.52], [59389.66, 1459627.59], [110454.31, 337925.86], [84528.85, 103448.27], [149643.13, 600000]
+    [88008.62, 363098.28], [80360.34, 566065.52], [59389.66, 1459627.59], [110454.31, 337925.86], [84528.85, 109474.30], [149643.13, 600000]
     // Se agrego la el mes de diciembre para carlos = 173586.04, carlos para el mes de diciembre debe descomponerse en 2 partes (venta propia) y (venta propia + agustin) donde venta propia =74412.78, venta propia + agustin =149643.13
     //carlos en el mes de diciembre debe graficarse en dos puntos para reflejar su venta real (venta propia)
 ];
