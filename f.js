@@ -258,9 +258,12 @@ const rawTransactions = [
     { id: 252, fecha: "25 NOV 26", mes: "NOVIEMBRE", cotizacion: "220 - 12350", factura: "FICCXX - 6851", cuenta: "ALUPREMIER", monto: 6818.48, montoSinIva: 5878.00, producto: "(SIGMARINE 28)(FLASH COAT)" },
     { id: 252, fecha: "25 NOV 26", mes: "NOVIEMBRE", cotizacion: "220 - 12361", factura: "FICCXX - 6854", cuenta: "GRUPO PYRGOS", monto: 6186.06, montoSinIva: 5332.82, producto: "(ESSENTIAL PRO IMPERMEABILIZANTE)" },
     { id: 252, fecha: "26 NOV 26", mes: "NOVIEMBRE", cotizacion: "TICKET DIRECTO", factura: "TC # - 0781", cuenta: "ESCOPICO", monto: 3692.00, montoSinIva: 3182.76, producto: "(PRO 1000)" },
-    { id: 252, fecha: "26 NOV 26", mes: "NOVIEMBRE", cotizacion: "TICKET DIRECTO", factura: "TC # - 0782", cuenta: "ING JAIME NIGMO", monto: 34603.99, montoSinIva: 29831.03, producto: "(VINIMEX CLASICA)(SELLADOR CLASICO)" },
-    { id: 252, fecha: "27 NOV 26", mes: "NOVIEMBRE", cotizacion: "220 - 12363", factura: "TC # - 0781", cuenta: "ING CARLOS CASTELLANOS", monto: 9329.79, montoSinIva: 8042.92, producto: "(SOLUTION PRO)" },
-    
+    { id: 252, fecha: "26 NOV 26", mes: "NOVIEMBRE", cotizacion: "TICKET DIRECTO", factura: "TC # - 0785", cuenta: "ING JAIME NIGMO", monto: 34603.99, montoSinIva: 29831.03, producto: "(VINIMEX CLASICA)(SELLADOR CLASICO)" },
+    { id: 253, fecha: "27 NOV 26", mes: "NOVIEMBRE", cotizacion: "TICKET DIRECTO", factura: "TC # - 0786", cuenta: "ING JUAN YERVES", monto: 4651.43, montoSinIva: 4009.85, producto: "(VINIMEX 3 EN 1)" },
+    { id: 254, fecha: "27 NOV 26", mes: "NOVIEMBRE", cotizacion: "TICKET DIRECTO", factura: "TC # - 0787", cuenta: "ING JUAN YERVES", monto: 790.00, montoSinIva: 681.03, producto: "(VINIMEX 3 EN 1)" },
+    { id: 255, fecha: "30 NOV 26", mes: "NOVIEMBRE", cotizacion: "220 - 12413", factura: "FICCXX - 6868", cuenta: "FREYCO MEXICO", monto: 8979.56, montoSinIva: 7741.0, producto: "(IMPERCOMEX 5 AÑOS)" },
+    { id: 256, fecha: "30 NOV 26", mes: "NOVIEMBRE", cotizacion: "FACTURA DIRECTA", factura: "FICCXX - 6870", cuenta: "ADSA", monto: 1948.80, montoSinIva: 1680.00, producto: "(SOLUTION PRO)" },
+
     
     
 ];
